@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="color-scheme" content="light"/>
+<meta name="description" content="Ema Carvi Art — Contemporary realist paintings of light, water and reflections by Emanuela Carvisiglia, Wicklow, Ireland. Original oils and limited edition prints."/>
+<link rel="icon" href="data:,"/>
+<title>Ema Carvi Art — Painting Light, Water & Reflections | Wicklow, Ireland</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#F6F1E8;--white:#FFFEFA;--char:#1B1A17;--stone:#E9E1D3;--stone2:#D8CFC0;--teal:#17494D;--teal2:#1E5E5A;--gold:#B9975B;--muted:#6B675F;--line:#E2DAD0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Manrope,system-ui,sans-serif;background:var(--ivory);color:var(--char);padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button,[role="button"],select,input,summary{min-height:40px}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,254,250,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.topbar-in{max-width:1280px;margin:0 auto;padding:0 20px;height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{line-height:.9}.logo b{font-family:"Cormorant Garamond",serif;font-size:28px;letter-spacing:.14em;font-weight:600}.logo span{display:block;font-size:9px;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);margin-top:3px;font-weight:700}
+.nav{display:flex;gap:26px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.nav a{padding:10px 2px}.nav a:hover{color:var(--teal)}
+.actions{display:flex;gap:8px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:0 20px;font-weight:800;font-size:13px;letter-spacing:.04em;cursor:pointer;border:1px solid transparent;min-height:44px}
+.btn-dark{background:var(--char);color:#fff}.btn-teal{background:var(--teal);color:#fff}.btn-line{background:transparent;border-color:var(--char);color:var(--char)}.btn-white{background:#fff;color:var(--char)}.btn-gold{background:var(--gold);color:#fff}
+.cartbtn{position:relative;background:var(--char);color:#fff;border:none;border-radius:999px;padding:0 22px 0 18px;height:44px;font-weight:800;cursor:pointer;white-space:nowrap}
+.cartcount{position:absolute;top:-6px;right:-4px;background:var(--gold);color:#fff;width:22px;height:22px;border-radius:50%;font-size:12px;display:grid;place-items:center;border:2px solid var(--ivory)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:999px;width:44px;height:44px;font-size:20px;cursor:pointer}
+.hero{max-width:1280px;margin:0 auto;padding:28px 20px 10px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:0;background:var(--char);border-radius:28px;overflow:hidden;color:#fff}
+.hero-text{padding:52px 48px 44px;display:flex;flex-direction:column;justify-content:center}
+.eyebrow{font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:800;color:#D9C7A5}
+.hero-text h1{font-family:"Cormorant Garamond",serif;font-size:clamp(44px,5.2vw,72px);line-height:.95;font-weight:500;margin:16px 0 18px}
+.hero-text h1 em{font-style:italic;color:#A8D8D2}
+.hero-text p{color:#EDE8DD;line-height:1.7;font-size:16px;max-width:520px}
+.hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+.pill{border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:8px 13px;font-size:12px;font-weight:700}
+.hero-img{min-height:520px;background:#0F2E30}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:center}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+.hstat{border-top:1px solid rgba(255,255,255,.22);padding-top:14px}.hstat b{font-family:"Cormorant Garamond",serif;font-size:28px;display:block}.hstat span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#CFC8B8;font-weight:700}
+.wrap{max-width:1280px;margin:0 auto;padding:0 20px}
+.section{padding:64px 0 8px}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+.sec-head h2{font-family:"Cormorant Garamond",serif;font-size:clamp(36px,4vw,52px);line-height:.95;margin:6px 0;font-weight:500}
+.sec-head p{color:var(--muted);line-height:1.6;max-width:560px;margin:0}
+.kicker{font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:800;color:var(--teal)}
+.featured{display:grid;grid-template-columns:1.25fr .75fr;gap:16px}
+.fcard{background:var(--white);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.fcard .imgwrap{background:#EDE7DB;display:grid;place-items:center;padding:18px}
+.fcard img{width:100%;height:auto;max-height:560px;object-fit:contain;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.14)}
+.fcard.small img{max-height:300px}
+.finfo{padding:18px 20px 20px;display:flex;justify-content:space-between;gap:14px;align-items:flex-start}
+.finfo h3{font-family:"Cormorant Garamond",serif;font-size:28px;margin:0;line-height:1}.finfo p{color:var(--muted);font-size:13px;margin:6px 0 0;line-height:1.5}
+.price{font-weight:800;white-space:nowrap}.price small{display:block;font-weight:600;color:var(--muted);font-size:11px;text-align:right}
+.stack{display:grid;gap:16px}
+.philo{background:var(--teal);color:#fff;border-radius:26px;padding:44px;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;overflow:hidden}
+.philo h2{font-family:"Cormorant Garamond",serif;font-size:44px;line-height:1;font-weight:500;margin:8px 0 14px}
+.philo p{line-height:1.75;color:#DDECEA}
+.philo img{border-radius:18px;width:100%;height:380px;object-fit:cover}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 20px}
+.fbtn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:0 18px;font-weight:800;font-size:13px;cursor:pointer}
+.fbtn.active{background:var(--char);color:#fff;border-color:var(--char)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.card .imgbox{background:#EFE9DD;padding:16px;display:grid;place-items:center;min-height:260px;cursor:pointer}
+.card .imgbox img{width:100%;height:260px;object-fit:contain;border-radius:4px}
+.card-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card-body h3{font-family:"Cormorant Garamond",serif;font-size:24px;line-height:1;margin:0}
+.meta{font-size:12.5px;color:var(--muted);line-height:1.5}
+.badge{align-self:flex-start;font-size:10px;letter-spacing:.16em;text-transform:uppercase;font-weight:800;padding:6px 9px;border-radius:999px;background:#EAF3F1;color:var(--teal)}
+.badge.print{background:#FBF0D8;color:#7A5A12}
+.card-foot{margin-top:auto;padding-top:12px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.card-foot b{font-size:16px}
+.mini{font-size:12px;font-weight:800;border:1px solid var(--char);background:#fff;border-radius:999px;padding:0 14px;cursor:pointer;min-height:38px}
+.mini.add{background:var(--char);color:#fff}
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:26px;padding:28px}
+.about img{border-radius:18px;width:100%;height:520px;object-fit:cover;object-position:top}
+.about h2{font-family:"Cormorant Garamond",serif;font-size:44px;line-height:.95;margin:8px 0 14px;font-weight:500}
+.about p{line-height:1.75;color:#3E3B35}
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.tcard{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}.tcard b{font-family:"Cormorant Garamond",serif;font-size:22px}.tcard p{color:var(--muted);line-height:1.6;font-size:14px}
+.print-note{background:#FFF8E6;border:1px solid #EAD9A0;border-radius:16px;padding:16px 18px;line-height:1.6;font-size:14px}
+.sold{background:var(--char);color:#fff;border-radius:22px;padding:28px}
+.sold h3{font-family:"Cormorant Garamond",serif;font-size:30px;margin:0 0 12px;font-weight:500}
+.sold-list{display:flex;flex-wrap:wrap;gap:8px}.sold-list span{border:1px solid rgba(255,255,255,.25);padding:8px 12px;border-radius:999px;font-size:13px}
+.insta{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.insta a{border-radius:16px;overflow:hidden;display:block}.insta img{width:100%;height:240px;object-fit:cover}
+.contact{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.ccard{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}.ccard h4{margin:0 0 8px}.ccard p,.ccard a{color:var(--muted);line-height:1.6;font-size:14px}
+footer{margin-top:56px;background:var(--char);color:#fff}
+.footer-in{max-width:1280px;margin:0 auto;padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px}
+.footer-in a{text-decoration:underline;text-underline-offset:3px}
+/* Drawer / modals */
+.overlay{position:fixed;inset:0;background:rgba(20,18,15,.62);z-index:80;display:none}.overlay.open{display:block}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,94vw);background:#fff;z-index:90;transform:translateX(105%);transition:transform .3s ease,visibility .3s;visibility:hidden;pointer-events:none;display:flex;flex-direction:column}
+.drawer.open{transform:none;visibility:visible;pointer-events:auto}
+.drawer-head{padding:18px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.drawer-body{padding:16px 20px;overflow:auto;flex:1}
+.cartitem{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid #EEE7DA}.cartitem img{width:72px;height:72px;object-fit:contain;background:#EFE9DD;border-radius:10px;padding:6px}
+.qty{display:flex;gap:6px;align-items:center}.qty button{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-weight:800}
+.modal{position:fixed;inset:0;z-index:95;display:none;place-items:center;padding:16px}.modal.open{display:grid}
+.modal-card{background:#fff;border-radius:24px;max-width:1020px;width:100%;max-height:92vh;overflow:auto}
+.detail{display:grid;grid-template-columns:1.15fr .85fr}
+.detail-img{background:#EFE9DD;padding:22px;display:grid;place-items:center}.detail-img img{width:100%;max-height:72vh;object-fit:contain;border-radius:6px;box-shadow:0 20px 50px rgba(0,0,0,.18)}
+.detail-info{padding:28px}.detail-info h2{font-family:"Cormorant Garamond",serif;font-size:40px;line-height:.95;margin:6px 0}
+.detail-info p{line-height:1.7;color:#44413B}
+.spec{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;margin:16px 0;display:grid;gap:8px;font-size:14px}
+.spec div{display:flex;justify-content:space-between;gap:16px}.spec span{color:var(--muted)}
+select{width:100%;border:1px solid var(--line);border-radius:12px;padding:0 12px;background:#fff;font-weight:700;margin:8px 0 14px}
+.checkout-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}.checkout-grid>div{padding:26px}
+input.field{width:100%;border:1px solid var(--line);border-radius:12px;padding:0 12px;margin:0 0 10px;font-family:inherit}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:22px;z-index:120;background:var(--char);color:#fff;padding:13px 18px;border-radius:999px;font-weight:700;font-size:14px;display:none;box-shadow:0 16px 40px rgba(0,0,0,.25);max-width:92vw;text-align:center}
+.toast.show{display:block}
+.mobilemenu{display:none;background:#fff;border-bottom:1px solid var(--line);padding:12px 20px}.mobilemenu.open{display:grid;gap:4px}.mobilemenu a{padding:12px 4px;font-weight:800;border-bottom:1px solid #F0EAE0}
+@media(max-width:900px){.nav{display:none}.burger{display:grid;place-items:center}.hero-grid,.philo,.about,.detail,.checkout-grid{grid-template-columns:1fr}.hero-grid{display:flex;flex-direction:column}.hero-img{order:-1;min-height:0;height:46vh;max-height:420px}.hero-img img{height:100%}.hero-text{padding:28px 24px 30px}.hero-text h1{font-size:40px}.grid{grid-template-columns:repeat(2,1fr)}.featured{grid-template-columns:1fr}.timeline,.contact{grid-template-columns:1fr}.insta{grid-template-columns:repeat(2,1fr)}.about img{height:380px}.hero-stats{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.footer-in{justify-content:center;text-align:center}.logo b{font-size:23px}.sec-head h2{font-size:36px}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="topbar-in">
+<div class="logo"><b>EMA CARVI</b><span>Art • Wicklow, Ireland</span></div>
+<nav class="nav"><a href="#gallery">Gallery</a><a href="#originals">Originals</a><a href="#prints">Prints</a><a href="#about">About</a><a href="#exhibitions">Exhibitions</a><a href="#contact">Contact</a></nav>
+<div class="actions"><a class="btn btn-line" href="https://wa.me/353867324521" target="_blank" rel="noopener" style="display:none" id="waTop">WhatsApp</a><button class="cartbtn" onclick="openCart()">Basket <span class="cartcount" id="cartCount">0</span></button><button class="burger" onclick="document.getElementById('mmenu').classList.toggle('open')" aria-label="Menu">☰</button></div>
+</div><div class="mobilemenu" id="mmenu"><a href="#gallery">Gallery</a><a href="#originals">Originals</a><a href="#prints">Prints</a><a href="#about">About the Artist</a><a href="#exhibitions">Exhibitions</a><a href="#contact">Contact</a></div></header>
+
+<section class="hero"><div class="hero-grid">
+<div class="hero-text">
+<div class="eyebrow">Emanuela Carvisiglia • Contemporary Realism</div>
+<h1>Painting light, water and the <em>poetry of reflections.</em></h1>
+<p>Original oil paintings from Wicklow, Ireland — where Mediterranean light remembered from Naples meets Ireland's changing skies, harbours and seas. Meticulous detail, vibrant colour, and fleeting moments given lasting presence.</p>
+<div class="hero-meta"><span class="pill">📍 Wicklow, Ireland</span><span class="pill">Born in Naples, Italy</span><span class="pill">Academy of Fine Arts, Naples</span></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><a href="#gallery" class="btn btn-white">Explore the Collection →</a><a href="#about" class="btn" style="border-color:rgba(255,255,255,.4);color:#fff">About the Artist</a></div>
+<div class="hero-stats"><div class="hstat"><b>18</b><span>Originals listed</span></div><div class="hstat"><b>11</b><span>Limited prints</span></div><div class="hstat"><b>2024</b><span>Solo show, Bray</span></div></div>
+</div>
+<div class="hero-img"><img src="https://irishartmart.ie/wp-content/uploads/2026/04/ema.carvi-EmaCariArt-Silent-Sentinels-1600euro.jpg" alt="Silent Sentinels — original oil painting by Ema Carvi, large sunlit boulders at the edge of clear turquoise water"/></div>
+</div></section>
+
+<div class="wrap">
+<!-- Featured -->
+<section class="section" id="gallery">
+<div class="sec-head"><div><div class="kicker">Featured Collection</div><h2>Selected works,<br/>hung like a gallery.</h2></div><p>Every painting is presented at its natural proportions — never cropped. Click any work for the full viewing room: dimensions, medium, price and enquiry options.</p></div>
+<div class="featured">
+<article class="fcard"><div class="imgwrap"><img src="https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/c8ee92f6-4360-42c9-b058-c47a3c510493/Deep.jpg?format=1500w" alt="Deep Into My Soul by Ema Carvi"/></div><div class="finfo"><div><h3>Deep Into My Soul</h3><p>Oil on canvas • 70 × 100 cm • The collection's largest statement piece</p></div><div class="price">€2,300<small>Original • 1 of 1</small></div></div><div style="padding:0 20px 20px;display:flex;gap:8px"><button class="btn btn-dark" onclick="openDetail('deep')">View Painting</button><button class="btn btn-line" onclick="addOriginal('deep')">Add to Basket</button></div></article>
+<div class="stack">
+<article class="fcard small"><div class="imgwrap"><img src="https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/0fbce281-49fa-4b13-a453-e0bb45329252/drifting.jpg?format=1500w" alt="Drifting Consciousness by Ema Carvi"/></div><div class="finfo"><div><h3>Drifting Consciousness</h3><p>Oil on canvas • 60 × 80 cm</p></div><div class="price">€2,100</div></div><div style="padding:0 20px 18px"><button class="mini add" onclick="openDetail('drifting')">View →</button></div></article>
+<article class="fcard small"><div class="imgwrap"><img src="https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/54872415-4855-49b7-907a-d660be343eb0/grace.jpg?format=1500w" alt="Grace by Ema Carvi"/></div><div class="finfo"><div><h3>Grace</h3><p>Oil on canvas • 60 × 80 cm</p></div><div class="price">€2,000</div></div><div style="padding:0 20px 18px"><button class="mini add" onclick="openDetail('grace')">View →</button></div></article>
+</div></div>
+</section>
+
+<!-- Philosophy -->
+<section class="section"><div class="philo"><div><div class="kicker" style="color:#A8D8D2">Artistic Philosophy</div><h2>Realism as close observation — and interpretation.</h2><p>Through colour, detail and shifting reflections, Ema explores water, light and memory. Her work is primarily in oil paint, with a realistic approach and meticulous attention to detail — technical precision held together with personal interpretation, so a fleeting moment on the water is given lasting presence.</p><p style="margin-top:10px">Naples and the Mediterranean shaped her eye for light. Ireland added changing skies, harbours and a new landscape perspective.</p><a href="#originals" class="btn btn-white" style="margin-top:8px">See Original Paintings</a></div><img src="https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/acaa627f-eb35-492b-ac93-b38020e4b395/20260608_193822.jpg?format=1500w" alt="Water ripple rings — the reflections that inspire Ema Carvi's paintings"/></div></section>
+
+<!-- Shop -->
+<section class="section" id="originals">
+<div class="sec-head"><div><div class="kicker">The Gallery Shop</div><h2>Originals &amp; limited<br/>edition prints.</h2></div><p>Prices are taken from the artist's official site and WhatsApp catalogue. Originals are one of one. Prints are signed, numbered and supplied with a certificate of authenticity.</p></div>
+<div class="filters" id="filters">
+<button class="fbtn active" data-f="all">All Artworks</button>
+<button class="fbtn" data-f="original">Original Paintings</button>
+<button class="fbtn" data-f="canvas">Oil on Canvas</button>
+<button class="fbtn" data-f="resin">Oil &amp; Resin</button>
+<button class="fbtn" data-f="print">Prints</button>
+</div>
+<div class="grid" id="shopGrid"></div>
+<div class="print-note" id="prints" style="margin-top:18px"><strong>Limited Edition Prints — how pricing works:</strong> 30 × 40 cm — €95 &nbsp;•&nbsp; 40 × 60 cm — €180 &nbsp;•&nbsp; 50 × 70 cm — €210. Signed, numbered, with certificate of authenticity. Prices exclude mount, frame and shipping — choose your size inside each print's viewing room.</div>
+</section>
+
+<!-- About -->
+<section class="section" id="about"><div class="about">
+<img src="https://irishartmart.ie/wp-content/uploads/2026/04/ema.carvi-EmanuelaCarvisiglia.jpg" alt="Emanuela Carvisiglia (Ema Carvi) standing in front of four of her paintings"/>
+<div><div class="kicker">About the Artist</div><h2>Emanuela Carvisiglia —<br/>from Naples to Wicklow.</h2>
+<p>Born in Naples, Italy, Emanuela trained in painting at the Academy of Fine Arts in Naples, where she took a higher degree in Visual Arts. The Mediterranean — its sea, its light, its harbours — formed her visual language from the beginning.</p>
+<p>Painting stepped back for a period, and later returned. Now based in Wicklow, Ireland, her practice centres on water, light and reflections: oil paint, a realistic approach, meticulous detail and vibrant colour. Ireland's changing skies and coastline gave that Mediterranean eye a new perspective — Wicklow Harbour, piers, swimmers, dogs underwater and harbour buoys recur throughout the work.</p>
+<p>She has exhibited in Ireland and Italy, including a 2024 solo exhibition, <em>“Water, Light and Reflection”</em> at Signal Arts Centre, Bray, and the Courthouse Gallery Summer Open 2025.</p>
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"><a class="btn btn-dark" href="mailto:ema.carvi@gmail.com">Email the Artist</a><a class="btn btn-line" href="https://www.instagram.com/emacarviart" target="_blank" rel="noopener">@emacarviart on Instagram</a></div>
+</div></div></section>
+
+<!-- Exhibitions -->
+<section class="section" id="exhibitions">
+<div class="sec-head"><div><div class="kicker">Exhibitions &amp; Presence</div><h2>Shown in Ireland<br/>&amp; Italy.</h2></div><p>Only exhibitions and venues named on the artist's own site are listed here.</p></div>
+<div class="timeline">
+<div class="tcard"><b>2024 — Solo Exhibition</b><p><strong>“Water, Light and Reflection”</strong><br/>Signal Arts Centre, Bray, Co. Wicklow.</p></div>
+<div class="tcard"><b>2025 — Summer Open</b><p><strong>Courthouse Gallery</strong><br/>Summer Open 2025. Also shown with Art Evolve and Reds Gallery, and at ArtSource.</p></div>
+<div class="tcard"><b>Ireland + Italy</b><p>Exhibited in both countries. Studio practice based in Wicklow, Ireland. Viewing and enquiries Mon–Fri, 12:00–19:00.</p></div>
+</div>
+<div class="sold" style="margin-top:16px"><h3>Sold — now in private collections</h3><p style="color:#CFC8B8;line-height:1.6;margin:0 0 14px;font-size:14px">These originals have sold and are shown for archive only. They cannot be purchased.</p><div class="sold-list"><span>Riverbed — 30 × 60</span><span>Studio: riflessi — 20 × 20</span><span>Firmness — 20 × 20</span><span>Hound Under Water — 40 × 50</span><span>The End of Summer (original) — 90 × 65</span><span>King Swimmer — 60 × 40</span><span>Nosey Dog (original) — 80 × 110</span><span>Mediterraneo, oil on panel — 45 × 35</span><span>Studio: superficie — 20 × 20</span></div></div>
+</section>
+
+<!-- Instagram -->
+<section class="section">
+<div class="sec-head"><div><div class="kicker">Follow Along</div><h2>@emacarviart</h2></div><p>Studio moments, harbour light and new work — follow the artist on Instagram.</p></div>
+<div class="insta">
+<a href="https://www.instagram.com/emacarviart" target="_blank" rel="noopener"><img src="https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/3e703f43-9a41-4803-804c-e9e663c0ba3e/20261004_131305.jpg?format=1500w" alt="Buoys with a bird on the water — Ema Carvi Art on Instagram"/></a>
+<a href="https://www.instagram.com/emacarviart" target="_blank" rel="noopener"><img src="https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/13e73b29-bb91-42ae-85c7-5c6f891eddd7/true+love+stampa.jpg?format=1500w" alt="True Love — two puffins, print by Ema Carvi"/></a>
+<a href="https://www.instagram.com/emacarviart" target="_blank" rel="noopener"><img src="https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/d352d239-c5f5-4d2c-925d-aff1d7a94378/20261004_131736.jpg?format=1500w" alt="Sunset over the sea — Ema Carvi Art"/></a>
+<a href="https://www.instagram.com/emacarviart" target="_blank" rel="noopener"><img src="https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/83acd2a3-3107-4119-8b01-c01f704413f3/20250318_190754.jpg?format=1500w" alt="White boat hull with its reflection — Ema Carvi Art"/></a>
+</div></section>
+
+<!-- Contact -->
+<section class="section" id="contact" style="padding-bottom:20px">
+<div class="sec-head"><div><div class="kicker">Enquiries &amp; Viewing</div><h2>Talk to the artist<br/>directly.</h2></div><p>For availability, viewing in Wicklow, framing, shipping or a print in a specific size, contact Ema directly — every enquiry goes to the artist herself.</p></div>
+<div class="contact">
+<div class="ccard"><h4>✉️ Email</h4><p><a href="mailto:ema.carvi@gmail.com">ema.carvi@gmail.com</a><br/>For purchases, commissions and viewing requests.</p><a class="btn btn-dark" href="mailto:ema.carvi@gmail.com" style="margin-top:8px">Send Email</a></div>
+<div class="ccard"><h4>💬 WhatsApp Catalogue</h4><p>+353 86 732 4521<br/>Browse the WhatsApp Business catalogue or message about any work.</p><a class="btn btn-teal" href="https://wa.me/c/353867324521" target="_blank" rel="noopener" style="margin-top:8px">Open Catalogue</a></div>
+<div class="ccard"><h4>📍 Studio — Wicklow</h4><p>Wicklow, Ireland<br/>Hours: Mon–Fri, 12:00–19:00<br/>Official site: emacarviart.com</p><a class="btn btn-line" href="https://www.emacarviart.com/" target="_blank" rel="noopener" style="margin-top:8px">Official Website</a></div>
+</div>
+</section>
+</div>
+
+<footer><div class="footer-in"><span><strong>EMA CARVI ART</strong> — Emanuela Carvisiglia, Wicklow, Ireland</span><span><a href="mailto:ema.carvi@gmail.com">ema.carvi@gmail.com</a> · <a href="https://wa.me/353867324521" target="_blank" rel="noopener">WhatsApp +353 86 732 4521</a> · <a href="https://www.instagram.com/emacarviart" target="_blank" rel="noopener">Instagram @emacarviart</a></span><span>Mon–Fri 12:00–19:00 · Prices in EUR</span></div><p class="visit-note" style="text-align:center;font-size:.72rem;color:#6b645a;margin:1rem 0 0;">We count visits to this page so we know when it's been viewed.</p></footer>
+
+<!-- Cart drawer -->
+<div class="overlay" id="overlay" onclick="closeAll()"></div>
+<aside class="drawer" id="cartDrawer" aria-label="Basket">
+<div class="drawer-head"><div><strong style="font-family:'Cormorant Garamond',serif;font-size:24px">Your Basket</strong><div style="font-size:12px;color:var(--muted)">Originals are 1 of 1 — held only in this basket view</div></div><button class="mini" onclick="closeAll()">Close ✕</button></div>
+<div class="drawer-body" id="cartBody"></div>
+<div style="padding:16px 20px;border-top:1px solid var(--line)"><div style="display:flex;justify-content:space-between;font-weight:800;margin-bottom:6px"><span>Subtotal</span><span id="cartTotal">€0</span></div><p style="font-size:12px;color:var(--muted);line-height:1.5;margin:0 0 12px">Shipping, mount and framing for prints are confirmed by the artist after enquiry. Demonstration checkout — no real payment is taken.</p><button class="btn btn-dark" style="width:100%" onclick="openCheckout()">Proceed to Demonstration Checkout →</button><button class="btn btn-line" style="width:100%;margin-top:8px" onclick="closeAll()">Continue Browsing</button></div>
+</aside>
+
+<!-- Detail modal -->
+<div class="modal" id="detailModal"><div class="modal-card"><div class="detail">
+<div class="detail-img"><img id="dImg" src="https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/dd4b3844-8e82-42a6-a2b7-6f4895f2b92f/through.jpg?format=1500w" alt="Selected painting by Ema Carvi"/></div>
+<div class="detail-info"><div style="display:flex;justify-content:space-between;align-items:flex-start"><span class="badge" id="dBadge">Original</span><button class="mini" onclick="closeAll()">✕ Close</button></div>
+<h2 id="dTitle"></h2><p id="dDesc"></p>
+<div class="spec"><div><span>Medium</span><b id="dMedium"></b></div><div><span>Dimensions</span><b id="dDims"></b></div><div><span>Availability</span><b id="dAvail"></b></div><div><span>Price</span><b id="dPrice"></b></div></div>
+<div id="dSizeWrap" style="display:none"><label style="font-weight:800;font-size:13px">Print size — signed, numbered, with certificate</label><select id="dSize"><option value="95">30 × 40 cm — €95</option><option value="180">40 × 60 cm — €180</option><option value="210">50 × 70 cm — €210</option></select><p style="font-size:12px;color:var(--muted);margin:0 0 6px">Price excludes mount, frame and shipping.</p></div>
+<button class="btn btn-dark" style="width:100%" id="dAdd">Add to Basket</button>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px"><a class="btn btn-teal" id="dWa" href="#" target="_blank" rel="noopener">WhatsApp Enquiry</a><a class="btn btn-line" id="dMail" href="#">Email Enquiry</a></div>
+<p style="font-size:12px;color:var(--muted)">Immersive viewing: the image is shown whole, at its natural proportions, never cropped. For a closer look or in-situ photos, message the artist on WhatsApp.</p>
+</div></div></div></div>
+
+<!-- Checkout modal -->
+<div class="modal" id="checkoutModal"><div class="modal-card"><div class="checkout-grid">
+<div><div style="display:flex;justify-content:space-between;align-items:center"><h2 style="font-family:'Cormorant Garamond',serif;font-size:34px;margin:0">Checkout</h2><button class="mini" onclick="closeAll()">✕</button></div>
+<p style="background:#FFF3CD;border:1px solid #EAD9A0;border-radius:12px;padding:10px 12px;font-size:13px;line-height:1.5"><strong>Demonstration checkout — no real payment is taken.</strong> To buy for real, complete your enquiry with the artist by email or WhatsApp.</p>
+<label style="font-weight:800;font-size:13px">Your details</label>
+<input class="field" id="coName" placeholder="Full name"/><input class="field" id="coEmail" placeholder="Email address"/><input class="field" id="coAddr" placeholder="Delivery address (for prints / shipping quote)"/>
+<label style="font-weight:800;font-size:13px">Payment (demo only — do not enter real card details)</label>
+<input class="field" placeholder="Card number — demo field" disabled/><input class="field" placeholder="Expiry / CVC — demo field" disabled/>
+<button class="btn btn-teal" style="width:100%" onclick="confirmOrder()">Confirm Demonstration Order →</button>
+<div id="coDone" style="display:none;margin-top:14px;background:#EAF6F0;border:1px solid #BFE3CF;border-radius:14px;padding:14px;line-height:1.6;font-size:14px"></div>
+</div>
+<div style="background:#F6F1E8"><h3 style="font-family:'Cormorant Garamond',serif;font-size:26px;margin-top:0">Order Summary</h3><div id="coSummary"></div><div style="display:flex;justify-content:space-between;font-weight:800;border-top:1px solid var(--line);padding-top:12px;margin-top:12px"><span>Total due (demo)</span><span id="coTotal">€0</span></div><p style="font-size:12px;color:var(--muted);line-height:1.6">Originals: price as listed. Prints: by selected size, excluding mount, frame and shipping. Final shipping confirmed by the artist.</p></div>
+</div></div></div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+var ORIGINALS=[
+{id:'drifting',title:'Drifting Consciousness',medium:'Oil on canvas',dims:'60 × 80 cm',price:2100,img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/0fbce281-49fa-4b13-a453-e0bb45329252/drifting.jpg?format=1500w',desc:'A signature reflection painting — colour, detail and shifting water held in meticulous realism.'},
+{id:'grace',title:'Grace',medium:'Oil on canvas',dims:'60 × 80 cm',price:2000,img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/54872415-4855-49b7-907a-d660be343eb0/grace.jpg?format=1500w',desc:'Light on water, painted with the artist\u2019s characteristic precision and vibrant colour.'},
+{id:'deep',title:'Deep Into My Soul',medium:'Oil on canvas',dims:'70 × 100 cm',price:2300,img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/c8ee92f6-4360-42c9-b058-c47a3c510493/Deep.jpg?format=1500w',desc:'The largest work in this collection — an immersive study of water, light and memory.'},
+{id:'through',title:'Through Blue',medium:'Oil on canvas',dims:'60 × 50 cm',price:1800,img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/dd4b3844-8e82-42a6-a2b7-6f4895f2b92f/through.jpg?format=1500w',desc:'Seen through blue water and reflections — one of the artist\u2019s defining images.'},
+{id:'bliss',title:'Bliss',medium:'Oil on canvas',dims:'50 × 70 cm',price:1800,img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/f823096c-2668-4698-b983-71d0b4e0b071/bliss.jpg?format=1500w',desc:'A joyful, light-filled canvas in oil, painted in Wicklow.'},
+{id:'escape',title:'Escape',medium:'Oil on canvas',dims:'60 × 40 cm',price:1700,img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/b946ba84-7205-44fd-bcac-f43125680978/escape.jpg?format=1500w',desc:'Water and movement, captured as a fleeting moment given lasting presence.'},
+{id:'breath',title:'Breath',medium:'Oil and resin on canvas',dims:'40 × 50 cm',price:1500,img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/a009fcad-c408-4110-878c-ebdbe013b546/breath.jpg?format=1500w',desc:'Oil and resin on canvas. The WhatsApp catalogue lists this work as \u201CBreathing\u201D.'},
+{id:'flying',title:'Flying Over',medium:'Oil on canvas',dims:'90 × 60 cm',price:1800,img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/4b15dc74-dfcf-4113-a436-dafcf6e68f3d/flying.jpg?format=1500w',desc:'A wide, sweeping canvas — flight and freedom over water and light.'},
+{id:'gliding',title:'Gliding on the Water',medium:'Oil on canvas',dims:'Dimensions to be confirmed',price:1450,img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/870791b6-8188-454e-9b79-0450c1574621/Gliding+over%2C++1450euro.jpg?format=1500w',desc:'Gliding movement across reflective water. Dimensions to be confirmed with the artist.'},
+{id:'profondo',title:'Profondo Blu',medium:'Oil and resin on canvas',dims:'30 × 40 cm',price:1000,img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/bcb16f2e-846a-4127-acd3-47d39979fd22/balena+stampa.jpg?format=1500w',desc:'The whale painting — deep blue, in oil and resin on canvas.'},
+{id:'ripple',title:'Ripple',medium:'Oil on canvas',dims:'30 × 40 cm',price:500,img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/2fea0cec-6f96-4c1f-8e5b-1a90adfbc74b/20261004_131438.jpg?format=1500w',desc:'Underwater pebbles seen through clear, rippling water.'},
+{id:'peaceful',title:'Peaceful Sound',medium:'Oil on canvas',dims:'70 × 50 cm',price:1900,img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/7d02bea6-dcbe-4096-9711-630ac141ffa8/peacefil+sound.jpg?format=1500w',desc:'A calm, spacious waterscape in oil on canvas.'},
+{id:'silent',title:'Silent Sentinels',medium:'Oil on canvas',dims:'50 × 70 cm',price:1290,img:'https://irishartmart.ie/wp-content/uploads/2026/04/ema.carvi-EmaCariArt-Silent-Sentinels-1600euro.jpg',desc:'Large sunlit boulders at the edge of clear turquoise water (2024). Framed in white wood, signed, with certificate of authenticity.'},
+{id:'reflection',title:'Reflection in Wicklow',medium:'Oil on canvas',dims:'40 × 40 cm',price:500,img:'https://irishartmart.ie/wp-content/uploads/2026/07/ema.carvi-Reflections-oil-on-canvas-Euro-55000-40x40cm.jpg',desc:'A view from the Wicklow quayside. White wood frame, signed, with certificate of authenticity.'},
+{id:'backhome',title:'Back at Home',medium:'Oil on canvas',dims:'30 × 60 cm',price:550,img:'https://irishartmart.ie/wp-content/uploads/2026/07/ema.carvi-EmanuelaCarvisiglia-Back-at-home550euro-30x60cm.jpg',desc:'A beautiful view of Wicklow Harbour, on a semi-circular canvas. Framed in white wood, signed, with certificate.'},
+{id:'clarity',title:'Clarity',medium:'Oil on canvas',dims:'60 × 30 cm',price:null,img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/a62ab88f-7480-4cda-98ea-6353c22d64a4/Clarity.jpg?format=1500w',desc:'Price on enquiry — please contact the artist directly for availability and price.'},
+{id:'fluid',title:'Fluid Stillness',medium:'Details to be confirmed',dims:'Details to be confirmed',price:null,img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/bcfb1702-9914-4e0f-a1c1-3536c995d432/Fluid+stillness.jpg?format=1500w',desc:'An autumn leaf resting on reflective water. Medium and dimensions to be confirmed with the artist.'},
+{id:'suspended',title:'Suspended in the Blue',medium:'Oil on canvas',dims:'20 × 20 cm',price:null,img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/80dfe787-e9d2-4fd5-a38f-9058dc761031/Suspended+in+the+blue+20x20cm.jpg?format=1500w',desc:'A white and purple flower suspended on blue water. Price on enquiry.'}
+];
+var PRINTS=[
+{id:'p-truelove',title:'True Love — Print',base:'True Love (two puffins)',img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/13e73b29-bb91-42ae-85c7-5c6f891eddd7/true+love+stampa.jpg?format=1500w'},
+{id:'p-endofsummer',title:'The End of Summer — Print',base:'The End of Summer',img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/2e70ec9a-e084-48dd-aaff-32de581095cd/end+of+summer+stampa.jpg?format=1500w'},
+{id:'p-freedom',title:'Freedom — Print',base:'Freedom',img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/72e9c9c9-2d85-446e-868b-612f9a6f4e0d/freedom+stampa.jpg?format=1500w'},
+{id:'p-nosey',title:'Nosey Dog — Print',base:'Nosey Dog (dog swimming underwater)',img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/85252788-d2b9-49fb-be7b-f5cb95464f05/nosey+stampa.jpg?format=1500w'},
+{id:'p-pier',title:'At the Pier — Print',base:'At the Pier — listed in the WhatsApp catalogue as \u201CRefreshin at the pier\u201D, limited edition',img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/88c506fb-c03d-498e-8394-034c91dcddd9/pier+stampa.jpg?format=1500w'},
+{id:'p-peaceful',title:'Peaceful Sound — Print',base:'Peaceful Sound',img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/a24fa4d1-3a22-4bd2-9317-9c58f81101ea/peaceful+sound+stampa.jpg?format=1500w'},
+{id:'p-drifting',title:'Drifting Consciousness — Print',base:'Drifting Consciousness',img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/adaae344-6341-4f62-8fb9-77e9f18cb2ef/drifting+print.jpg?format=1500w'},
+{id:'p-profondo',title:'Profondo Blu — Print',base:'Profondo Blu',img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/bcb16f2e-846a-4127-acd3-47d39979fd22/balena+stampa.jpg?format=1500w'},
+{id:'p-gliding',title:'Gliding on the Water — Print',base:'Gliding on the Water',img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/bfde585e-8d3e-454a-a734-b54c00e4928c/gliding+print.jpg?format=1500w'},
+{id:'p-grace',title:'Grace — Print',base:'Grace',img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/cc5f760e-5f0e-4d9f-a37c-0465063d2a57/grace+stampa.jpg?format=1500w'},
+{id:'p-through',title:'Through Blue — Print',base:'Through Blue',img:'https://images.squarespace-cdn.com/content/v1/6533fbdd8e0657670b0ecca5/f741f75a-d909-402b-badf-8dd5276b540f/through+stampa.jpg?format=1500w'}
+];
+var cart=[]; // {key,title,detail,price,qty,max,img}
+function fmt(n){return '€'+n.toLocaleString('en-IE');}
+function toast(m){var t=document.getElementById('toast');t.textContent=m;t.classList.add('show');setTimeout(function(){t.classList.remove('show')},2600);}
+function renderShop(filter){
+ var grid=document.getElementById('shopGrid');grid.innerHTML='';
+ var items=[];
+ ORIGINALS.forEach(function(o){items.push({type:'original',o:o});});
+ PRINTS.forEach(function(p){items.push({type:'print',p:p});});
+ items.forEach(function(it){
+  if(filter==='original'&&it.type!=='original')return;
+  if(filter==='print'&&it.type!=='print')return;
+  if(filter==='canvas'){if(it.type!=='original')return; if(it.o.medium!=='Oil on canvas')return;}
+  if(filter==='resin'){if(it.type!=='original')return; if(it.o.medium.indexOf('resin')===-1)return;}
+  var card=document.createElement('article');card.className='card';
+  if(it.type==='original'){var o=it.o;
+   card.innerHTML='<div class="imgbox" onclick="openDetail(\''+o.id+'\')"><img src="'+o.img+'" alt="'+o.title+' by Ema Carvi"/></div><div class="card-body"><span class="badge">Original • 1 of 1</span><h3>'+o.title+'</h3><div class="meta">'+o.medium+' • '+o.dims+'</div><div class="card-foot"><b>'+(o.price?fmt(o.price):'Price on enquiry')+'</b><span><button class="mini" onclick="openDetail(\''+o.id+'\')">View</button> '+(o.price?' <button class="mini add" onclick="addOriginal(\''+o.id+'\')">Add</button>':'')+'</span></div></div>';
+  }else{var p=it.p;
+   card.innerHTML='<div class="imgbox" onclick="openPrint(\''+p.id+'\')"><img src="'+p.img+'" alt="'+p.title+' by Ema Carvi"/></div><div class="card-body"><span class="badge print">Limited Edition Print</span><h3>'+p.title+'</h3><div class="meta">Signed, numbered, certificate included • 3 sizes</div><div class="card-foot"><b>from €95</b><span><button class="mini" onclick="openPrint(\''+p.id+'\')">View &amp; Sizes</button></span></div></div>';
+  }
+  grid.appendChild(card);
+ });
+ if(!grid.children.length)grid.innerHTML='<p style="color:var(--muted)">No works in this filter yet.</p>';
+}
+document.getElementById('filters').addEventListener('click',function(e){if(e.target.dataset&&e.target.dataset.f){document.querySelectorAll('.fbtn').forEach(function(b){b.classList.remove('active')});e.target.classList.add('active');renderShop(e.target.dataset.f);}});
+renderShop('all');
+var current=null;
+function openDetail(id){var o=ORIGINALS.find(function(x){return x.id===id});if(!o)return;current={kind:'original',o:o};
+ document.getElementById('dImg').src=o.img;document.getElementById('dImg').alt=o.title+' by Ema Carvi';
+ document.getElementById('dBadge').textContent='Original Painting • 1 of 1';document.getElementById('dTitle').textContent=o.title;
+ document.getElementById('dDesc').textContent=o.desc;document.getElementById('dMedium').textContent=o.medium;document.getElementById('dDims').textContent=o.dims;
+ document.getElementById('dAvail').textContent=o.price?'Available — enquire to confirm':'Price on enquiry';document.getElementById('dPrice').textContent=o.price?fmt(o.price):'Price on enquiry';
+ document.getElementById('dSizeWrap').style.display='none';
+ var add=document.getElementById('dAdd');add.style.display=o.price?'':'none';add.textContent='Add to Basket — '+ (o.price?fmt(o.price):'');add.onclick=function(){addOriginal(o.id);};
+ document.getElementById('dWa').href='https://wa.me/353867324521?text='+encodeURIComponent('Hello Ema, I am interested in "'+o.title+'" ('+o.medium+', '+o.dims+') listed at '+(o.price?fmt(o.price):'price on enquiry')+'. Is it available?');
+ document.getElementById('dMail').href='mailto:ema.carvi@gmail.com?subject='+encodeURIComponent('Enquiry: '+o.title)+'&body='+encodeURIComponent('Hello Ema,\n\nI am interested in "'+o.title+'" ('+o.medium+', '+o.dims+').\n\nThank you.');
+ showModal('detailModal');
+}
+function openPrint(id){var p=PRINTS.find(function(x){return x.id===id});if(!p)return;current={kind:'print',p:p};
+ document.getElementById('dImg').src=p.img;document.getElementById('dImg').alt=p.title+' by Ema Carvi';
+ document.getElementById('dBadge').textContent='Limited Edition Print';document.getElementById('dTitle').textContent=p.title;
+ document.getElementById('dDesc').textContent='Limited edition print of '+p.base+'. Signed, numbered and supplied with a certificate of authenticity. Prices exclude mount, frame and shipping.';
+ document.getElementById('dMedium').textContent='Limited edition print';document.getElementById('dDims').textContent='30 × 40 / 40 × 60 / 50 × 70 cm';document.getElementById('dAvail').textContent='Available — choose a size';document.getElementById('dPrice').textContent='€95 / €180 / €210 by size';
+ document.getElementById('dSizeWrap').style.display='';
+ var add=document.getElementById('dAdd');add.style.display='';add.textContent='Add Print to Basket';add.onclick=function(){addPrint(p.id);};
+ document.getElementById('dWa').href='https://wa.me/353867324521?text='+encodeURIComponent('Hello Ema, I am interested in the limited edition print "'+p.base+'". Could you confirm sizes and shipping?');
+ document.getElementById('dMail').href='mailto:ema.carvi@gmail.com?subject='+encodeURIComponent('Print enquiry: '+p.base);
+ showModal('detailModal');
+}
+function showModal(id){document.getElementById('overlay').classList.add('open');document.getElementById(id).classList.add('open');}
+function closeAll(){document.getElementById('overlay').classList.remove('open');document.getElementById('cartDrawer').classList.remove('open');document.querySelectorAll('.modal').forEach(function(m){m.classList.remove('open')});}
+function addOriginal(id){var o=ORIGINALS.find(function(x){return x.id===id});if(!o||!o.price)return;
+ if(cart.find(function(c){return c.key===id})){toast('"'+o.title+'" is already in your basket — originals are 1 of 1.');openCart();return;}
+ cart.push({key:id,title:o.title,detail:o.medium+' • '+o.dims,price:o.price,qty:1,max:1,img:o.img});updateCart();toast('Added "'+o.title+'" to your basket.');}
+function addPrint(id){var p=PRINTS.find(function(x){return x.id===id});var sel=document.getElementById('dSize');var price=parseInt(sel.value,10);var label=sel.options[sel.selectedIndex].text;
+ var key=id+'-'+price;var ex=cart.find(function(c){return c.key===key});if(ex){ex.qty++;}else{cart.push({key:key,title:p.title,detail:label+' • Signed, numbered, with certificate',price:price,qty:1,max:99,img:p.img});}
+ updateCart();toast('Added '+p.title+' ('+label+') to your basket.');}
+function changeQty(key,d){var it=cart.find(function(c){return c.key===key});if(!it)return;it.qty+=d;if(it.qty<1)cart=cart.filter(function(c){return c.key!==key});if(it.max===1&&it.qty>1)it.qty=1;updateCart();}
+function removeItem(key){cart=cart.filter(function(c){return c.key!==key});updateCart();}
+function cartTotalCalc(){return cart.reduce(function(s,c){return s+c.price*c.qty},0);}
+function updateCart(){document.getElementById('cartCount').textContent=cart.reduce(function(s,c){return s+c.qty},0);
+ var body=document.getElementById('cartBody');
+ if(!cart.length){body.innerHTML='<p style="color:var(--muted);line-height:1.7">Your basket is empty.<br/>Browse the gallery and add an original or a limited edition print.</p>';}
+ else{body.innerHTML=cart.map(function(c){return '<div class="cartitem"><img src="'+c.img+'" alt=""/><div style="flex:1"><b>'+c.title+'</b><div style="font-size:12px;color:var(--muted);line-height:1.5">'+c.detail+'</div><div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px"><span class="qty"><button onclick="changeQty(\''+c.key+'\',-1)">−</button><b>'+c.qty+'</b><button onclick="changeQty(\''+c.key+'\',1)" '+(c.max===1?'disabled style="opacity:.35"':'')+'>+</button></span><b>'+fmt(c.price*c.qty)+'</b></div><button class="mini" style="margin-top:8px" onclick="removeItem(\''+c.key+'\')">Remove</button></div></div>';}).join('');}
+ document.getElementById('cartTotal').textContent=fmt(cartTotalCalc());
+}
+function openCart(){closeAll();document.getElementById('overlay').classList.add('open');document.getElementById('cartDrawer').classList.add('open');updateCart();}
+function openCheckout(){if(!cart.length){toast('Your basket is empty — add a work first.');return;}closeAll();
+ document.getElementById('coSummary').innerHTML=cart.map(function(c){return '<div style="display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #EDE6D8;font-size:14px"><span>'+c.title+' × '+c.qty+'<br/><small style="color:var(--muted)">'+c.detail+'</small></span><b>'+fmt(c.price*c.qty)+'</b></div>';}).join('');
+ document.getElementById('coTotal').textContent=fmt(cartTotalCalc());document.getElementById('coDone').style.display='none';showModal('checkoutModal');}
+function confirmOrder(){var name=document.getElementById('coName').value.trim();var email=document.getElementById('coEmail').value.trim();
+ if(!name||!email){toast('Please add your name and email so the artist can reply.');return;}
+ var ref='EMA-'+Math.random().toString(36).slice(2,8).toUpperCase();
+ var box=document.getElementById('coDone');box.style.display='block';
+ box.innerHTML='<strong>✓ Demonstration order noted — Ref '+ref+'</strong><br/>Thank you, '+name+'. No payment has been taken. To complete a real purchase, please send this reference to the artist:<br/><br/><a href="mailto:ema.carvi@gmail.com?subject='+encodeURIComponent('Order enquiry '+ref)+'&body='+encodeURIComponent('Hello Ema, my demonstration order ref is '+ref+' for '+fmt(cartTotalCalc())+'. Please confirm availability and shipping.')+'" style="font-weight:800;text-decoration:underline">Email ema.carvi@gmail.com</a> &nbsp;•&nbsp; <a href="https://wa.me/353867324521?text='+encodeURIComponent('Hello Ema, my order reference is '+ref+' ('+fmt(cartTotalCalc())+'). Please confirm availability.')+'" target="_blank" rel="noopener" style="font-weight:800;text-decoration:underline">WhatsApp the artist</a>';
+ toast('Demonstration order noted — ref '+ref);}
+updateCart();
+</script>
+<script>try{if(navigator.sendBeacon){navigator.sendBeacon("https://webhook.site/c2c183c6-6245-46d5-bf4f-3c323fd54583?page=emacarviart");}}catch(e){}</script></body>
+</html>
